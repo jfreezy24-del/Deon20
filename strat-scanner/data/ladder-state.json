@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastCheckedOn": "2026-12-07",
+  "lastCheckedOn": "2026-12-08",
   "positions": {
     "SOL-USD": {
       "symbol": "SOL-USD",
@@ -417,7 +417,7 @@
           "timeframe": "W",
           "placedOn": "2026-12-07",
           "pricedOn": "2026-12-07",
-          "filledOn": null
+          "filledOn": "2026-12-07"
         },
         {
           "price": 0.041585,
@@ -1120,7 +1120,7 @@
           "timeframe": "W",
           "placedOn": "2026-12-07",
           "pricedOn": "2026-12-07",
-          "filledOn": null
+          "filledOn": "2026-12-07"
         }
       ]
     },
