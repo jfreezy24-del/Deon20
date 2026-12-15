@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastCheckedOn": "2026-12-14",
+  "lastCheckedOn": "2026-12-15",
   "positions": {
     "SOL-USD": {
       "symbol": "SOL-USD",
@@ -137,7 +137,7 @@
           "timeframe": "W",
           "placedOn": "2026-12-14",
           "pricedOn": "2026-12-14",
-          "filledOn": null
+          "filledOn": "2026-12-14"
         },
         {
           "price": 47.4798,
@@ -453,7 +453,7 @@
           "timeframe": "W",
           "placedOn": "2026-12-14",
           "pricedOn": "2026-12-14",
-          "filledOn": null
+          "filledOn": "2026-12-14"
         },
         {
           "price": 0.03826,
@@ -594,7 +594,7 @@
           "timeframe": "W",
           "placedOn": "2026-12-14",
           "pricedOn": "2026-12-14",
-          "filledOn": null
+          "filledOn": "2026-12-14"
         },
         {
           "price": 34069.69,
@@ -857,7 +857,7 @@
           "timeframe": "W",
           "placedOn": "2026-12-14",
           "pricedOn": "2026-12-14",
-          "filledOn": null
+          "filledOn": "2026-12-14"
         },
         {
           "price": 1297,
@@ -1270,7 +1270,7 @@
           "timeframe": "W",
           "placedOn": "2026-12-14",
           "pricedOn": "2026-12-14",
-          "filledOn": null
+          "filledOn": "2026-12-14"
         },
         {
           "price": 0.5076,
@@ -1419,7 +1419,7 @@
           "timeframe": "W",
           "placedOn": "2026-12-14",
           "pricedOn": "2026-12-14",
-          "filledOn": null
+          "filledOn": "2026-12-14"
         },
         {
           "price": 0.100387,
