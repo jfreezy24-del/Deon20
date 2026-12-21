@@ -4,7 +4,7 @@
   "positions": {
     "SOL-USD": {
       "symbol": "SOL-USD",
-      "planDate": "2026-12-14",
+      "planDate": "2026-12-21",
       "rungs": [
         {
           "price": 75.681,
@@ -140,28 +140,37 @@
           "filledOn": "2026-12-14"
         },
         {
-          "price": 47.4798,
-          "allocationPct": 34,
-          "source": "Measured move",
+          "price": 52.9215,
+          "allocationPct": 28,
+          "source": "Prior week low",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         },
         {
-          "price": 37.3014,
+          "price": 48.6827,
+          "allocationPct": 34,
+          "source": "Measured move",
+          "timeframe": "W",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
+          "filledOn": null
+        },
+        {
+          "price": 38.2121,
           "allocationPct": 38,
           "source": "Measured move",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         }
       ]
     },
     "AVAX-USD": {
       "symbol": "AVAX-USD",
-      "planDate": "2026-12-14",
+      "planDate": "2026-12-21",
       "rungs": [
         {
           "price": 6.35,
@@ -289,28 +298,28 @@
           "filledOn": "2026-12-04"
         },
         {
-          "price": 4.6246,
+          "price": 5.4163,
           "allocationPct": 34,
-          "source": "Measured move",
+          "source": "Prior week low",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         },
         {
-          "price": 3.5069,
+          "price": 4.999,
           "allocationPct": 38,
-          "source": "Measured move",
+          "source": "Weekly pivot low",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         }
       ]
     },
     "DOGE-USD": {
       "symbol": "DOGE-USD",
-      "planDate": "2026-12-14",
+      "planDate": "2026-12-21",
       "rungs": [
         {
           "price": 0.069462,
@@ -456,28 +465,37 @@
           "filledOn": "2026-12-14"
         },
         {
-          "price": 0.03826,
-          "allocationPct": 34,
-          "source": "Measured move",
+          "price": 0.042549,
+          "allocationPct": 28,
+          "source": "Prior week low",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         },
         {
-          "price": 0.029006,
+          "price": 0.039141,
+          "allocationPct": 34,
+          "source": "Measured move",
+          "timeframe": "W",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
+          "filledOn": null
+        },
+        {
+          "price": 0.029753,
           "allocationPct": 38,
           "source": "Measured move",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         }
       ]
     },
     "BTC-USD": {
       "symbol": "BTC-USD",
-      "planDate": "2026-12-14",
+      "planDate": "2026-12-21",
       "rungs": [
         {
           "price": 76669.5,
@@ -597,12 +615,21 @@
           "filledOn": "2026-12-14"
         },
         {
-          "price": 34069.69,
+          "price": 42457.24,
+          "allocationPct": 36,
+          "source": "Prior week low",
+          "timeframe": "W",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
+          "filledOn": null
+        },
+        {
+          "price": 40834.23,
           "allocationPct": 33,
           "source": "Weekly pivot low",
           "timeframe": "W",
-          "placedOn": "2026-12-07",
-          "pricedOn": "2026-12-07",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         },
         {
@@ -618,7 +645,7 @@
     },
     "LTC-USD": {
       "symbol": "LTC-USD",
-      "planDate": "2026-12-14",
+      "planDate": "2026-12-21",
       "rungs": [
         {
           "price": 43.855,
@@ -737,28 +764,28 @@
           "filledOn": "2026-12-01"
         },
         {
-          "price": 37.429,
+          "price": 38.4021,
           "allocationPct": 34,
-          "source": "Prior month low",
-          "timeframe": "M",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "source": "Prior week low",
+          "timeframe": "W",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         },
         {
-          "price": 34.2856,
+          "price": 31.1353,
           "allocationPct": 38,
-          "source": "Prior week low",
+          "source": "Weekly pivot low",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         }
       ]
     },
     "ETH-USD": {
       "symbol": "ETH-USD",
-      "planDate": "2026-12-14",
+      "planDate": "2026-12-21",
       "rungs": [
         {
           "price": 2388.13,
@@ -860,28 +887,28 @@
           "filledOn": "2026-12-14"
         },
         {
-          "price": 1297,
+          "price": 1302.81,
           "allocationPct": 33,
-          "source": "Weekly pivot low",
+          "source": "Prior week low",
           "timeframe": "W",
           "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         },
         {
-          "price": 999,
+          "price": 1243.29,
           "allocationPct": 31,
-          "source": "Monthly pivot low",
-          "timeframe": "M",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "source": "Weekly pivot low",
+          "timeframe": "W",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         }
       ]
     },
     "DOT-USD": {
       "symbol": "DOT-USD",
-      "planDate": "2026-12-14",
+      "planDate": "2026-12-21",
       "rungs": [
         {
           "price": 0.751623,
@@ -1009,37 +1036,28 @@
           "filledOn": "2026-12-04"
         },
         {
-          "price": 0.508371,
-          "allocationPct": 28,
+          "price": 0.518625,
+          "allocationPct": 45,
           "source": "Prior week low",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         },
         {
-          "price": 0.439875,
-          "allocationPct": 34,
-          "source": "Measured move",
+          "price": 0.4604,
+          "allocationPct": 55,
+          "source": "Weekly pivot low",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
-          "filledOn": null
-        },
-        {
-          "price": 0.318465,
-          "allocationPct": 38,
-          "source": "Measured move",
-          "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         }
       ]
     },
     "LINK-USD": {
       "symbol": "LINK-USD",
-      "planDate": "2026-12-14",
+      "planDate": "2026-12-21",
       "rungs": [
         {
           "price": 10.9957,
@@ -1159,19 +1177,19 @@
           "filledOn": "2026-12-07"
         },
         {
-          "price": 6.554,
+          "price": 6.6976,
           "allocationPct": 55,
           "source": "Prior week low",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         }
       ]
     },
     "XRP-USD": {
       "symbol": "XRP-USD",
-      "planDate": "2026-12-14",
+      "planDate": "2026-12-21",
       "rungs": [
         {
           "price": 1.4181,
@@ -1273,12 +1291,21 @@
           "filledOn": "2026-12-14"
         },
         {
-          "price": 0.5076,
+          "price": 0.713755,
+          "allocationPct": 20,
+          "source": "Prior week low",
+          "timeframe": "W",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
+          "filledOn": null
+        },
+        {
+          "price": 0.586627,
           "allocationPct": 24,
           "source": "Weekly pivot low",
           "timeframe": "W",
-          "placedOn": "2026-11-16",
-          "pricedOn": "2026-11-16",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         },
         {
@@ -1303,7 +1330,7 @@
     },
     "ADA-USD": {
       "symbol": "ADA-USD",
-      "planDate": "2026-12-14",
+      "planDate": "2026-12-21",
       "rungs": [
         {
           "price": 0.174358,
@@ -1422,28 +1449,28 @@
           "filledOn": "2026-12-14"
         },
         {
-          "price": 0.100387,
-          "allocationPct": 34,
-          "source": "Measured move",
+          "price": 0.116425,
+          "allocationPct": 45,
+          "source": "Prior week low",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         },
         {
-          "price": 0.077082,
-          "allocationPct": 38,
-          "source": "Measured move",
+          "price": 0.110425,
+          "allocationPct": 55,
+          "source": "Weekly pivot low",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         }
       ]
     },
     "HYPE-USD": {
       "symbol": "HYPE-USD",
-      "planDate": "2026-12-14",
+      "planDate": "2026-12-21",
       "rungs": [
         {
           "price": 79.6125,
@@ -1518,21 +1545,30 @@
           "filledOn": "2026-12-05"
         },
         {
-          "price": 57.345,
-          "allocationPct": 38,
+          "price": 59.1482,
+          "allocationPct": 19,
           "source": "Prior week low",
           "timeframe": "W",
-          "placedOn": "2026-12-14",
-          "pricedOn": "2026-12-14",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         },
         {
-          "price": 52.6069,
-          "allocationPct": 62,
+          "price": 55.7631,
+          "allocationPct": 32,
+          "source": "Prior month low",
+          "timeframe": "M",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
+          "filledOn": null
+        },
+        {
+          "price": 51.1075,
+          "allocationPct": 49,
           "source": "Weekly pivot low",
           "timeframe": "W",
-          "placedOn": "2026-11-09",
-          "pricedOn": "2026-11-09",
+          "placedOn": "2026-12-21",
+          "pricedOn": "2026-12-21",
           "filledOn": null
         }
       ]
