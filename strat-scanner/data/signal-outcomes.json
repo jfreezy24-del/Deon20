@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastCheckedOn": "2026-12-28",
+  "lastCheckedOn": "2026-12-29",
   "signals": [
     {
       "key": "AAPL|M|bullish|3-2-2 Reversal|1796101200",
@@ -37,7 +37,7 @@
       "triggerBarEnd": 1797627600,
       "enrolledOn": "2026-12-19",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -78,13 +78,13 @@
       "triggerBarEnd": 1798036200,
       "enrolledOn": "2026-12-24",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1798036200,
         "fill": 479.76,
         "mfeR": 0.74,
         "maeR": 0.737,
-        "barsHeld": 2,
+        "barsHeld": 3,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -124,7 +124,7 @@
       "triggerBarEnd": 1798059601,
       "enrolledOn": "2026-12-24",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -164,13 +164,13 @@
       "triggerBarEnd": 1798036200,
       "enrolledOn": "2026-12-24",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1798036200,
         "fill": 273.1,
         "mfeR": 0.774,
         "maeR": 0.9567,
-        "barsHeld": 2,
+        "barsHeld": 3,
         "reachedTarget2": false,
         "gappedEntry": true
       }
@@ -210,6 +210,7 @@
       "triggerBarEnd": 1798135201,
       "enrolledOn": "2026-12-25",
       "resolution": {
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -249,7 +250,7 @@
       "triggerBarEnd": 1796083200,
       "enrolledOn": "2026-12-01",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "PENDING"
       }
     },
@@ -290,13 +291,13 @@
       "triggerBarEnd": 1797206400,
       "enrolledOn": "2026-12-15",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1797206400,
         "fill": 45626.6,
         "mfeR": 0.5839,
         "maeR": 0.9276,
-        "barsHeld": 15,
+        "barsHeld": 16,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -338,13 +339,13 @@
       "triggerBarEnd": 1797811200,
       "enrolledOn": "2026-12-25",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1797897600,
         "fill": 47995.65,
         "mfeR": 0.4814,
         "maeR": 0.6129,
-        "barsHeld": 7,
+        "barsHeld": 8,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -384,7 +385,7 @@
       "triggerBarEnd": 1797454800,
       "enrolledOn": "2026-12-17",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -423,13 +424,13 @@
       "triggerBarEnd": 1798059600,
       "enrolledOn": "2026-12-24",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1798122600,
         "fill": 502.22,
         "mfeR": 0.3635,
         "maeR": 0.0849,
-        "barsHeld": 1,
+        "barsHeld": 2,
         "reachedTarget2": false,
         "gappedEntry": true
       }
@@ -470,13 +471,13 @@
       "triggerBarEnd": 1797541200,
       "enrolledOn": "2026-12-18",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1797604200,
         "fill": 491.92,
         "mfeR": 0.7886,
         "maeR": 0.1563,
-        "barsHeld": 5,
+        "barsHeld": 6,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -516,13 +517,61 @@
       "triggerBarEnd": 1794787200,
       "enrolledOn": "2026-11-16",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1795132800,
         "fill": 0.0555,
         "mfeR": 0.9102,
         "maeR": 0.5161,
-        "barsHeld": 39,
+        "barsHeld": 40,
+        "reachedTarget2": false,
+        "gappedEntry": false
+      }
+    },
+    {
+      "key": "DOGE-USD|W|bearish|2-2 Reversal|1797811200",
+      "symbol": "DOGE-USD",
+      "timeframe": "W",
+      "direction": "bearish",
+      "pattern": "2-2 Reversal",
+      "sequence": "2u-?",
+      "scenario": "reversal",
+      "compression": false,
+      "isReversal": true,
+      "confidence": 50,
+      "confidenceLabel": "Medium",
+      "factorKeys": [
+        "base",
+        "ftfc-aligned",
+        "ftfc-opposed",
+        "rr-poor",
+        "close-location",
+        "reversal-backed",
+        "in-force"
+      ],
+      "aligned": 3,
+      "opposed": 1,
+      "fullContinuity": false,
+      "status": "TRIGGERED",
+      "levels": {
+        "entry": 0.04658,
+        "stop": 0.06032,
+        "target1": 0.04593,
+        "target2": 0.01226,
+        "rr1": 0.05,
+        "rr2": 2.5
+      },
+      "setupBarTime": 1797811200,
+      "triggerBarEnd": 1798416000,
+      "enrolledOn": "2026-12-29",
+      "resolution": {
+        "lastBarTime": 1798502400,
+        "status": "OPEN",
+        "triggeredAt": 1798502400,
+        "fill": 0.0466,
+        "mfeR": 0.0011,
+        "maeR": 0.0905,
+        "barsHeld": 1,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -561,47 +610,7 @@
       "triggerBarEnd": 1798416000,
       "enrolledOn": "2026-12-28",
       "resolution": {
-        "lastBarTime": 1798416000,
-        "status": "PENDING"
-      }
-    },
-    {
-      "key": "EURUSD=X|D|bearish|2-2 Reversal|1798070400",
-      "symbol": "EURUSD=X",
-      "symbolName": "EUR/USD",
-      "timeframe": "D",
-      "direction": "bearish",
-      "pattern": "2-2 Reversal",
-      "sequence": "2u-?",
-      "scenario": "reversal",
-      "compression": false,
-      "isReversal": true,
-      "confidence": 63,
-      "confidenceLabel": "Medium",
-      "factorKeys": [
-        "base",
-        "ftfc-full",
-        "rr-ok",
-        "close-location",
-        "reversal-backed"
-      ],
-      "aligned": 3,
-      "opposed": 0,
-      "fullContinuity": true,
-      "status": "POTENTIAL",
-      "levels": {
-        "entry": 1.06,
-        "stop": 1.08,
-        "target1": 1.02,
-        "target2": 0.99579,
-        "rr1": 1.5,
-        "rr2": 2.5
-      },
-      "setupBarTime": 1798070400,
-      "triggerBarEnd": 1798444663,
-      "enrolledOn": "2026-12-28",
-      "resolution": {
-        "lastBarTime": 1798444663,
+        "lastBarTime": 1798502400,
         "status": "PENDING"
       }
     },
@@ -640,13 +649,13 @@
       "triggerBarEnd": 1796349394,
       "enrolledOn": "2026-12-04",
       "resolution": {
-        "lastBarTime": 1798444663,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1797379200,
         "fill": 1.07,
-        "mfeR": 0.1179,
+        "mfeR": 0.1187,
         "maeR": 0.2181,
-        "barsHeld": 8,
+        "barsHeld": 9,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -687,12 +696,12 @@
       "triggerBarEnd": 1797005832,
       "enrolledOn": "2026-12-11",
       "resolution": {
-        "lastBarTime": 1798444663,
+        "lastBarTime": 1798502400,
         "status": "PENDING"
       }
     },
     {
-      "key": "EURUSD=X|W|bearish|2-1-2 Continuation|1797811200",
+      "key": "EURUSD=X|W|bearish|2-1-2 Continuation|1798416000",
       "symbol": "EURUSD=X",
       "symbolName": "EUR/USD",
       "timeframe": "W",
@@ -702,125 +711,32 @@
       "scenario": "continuation",
       "compression": true,
       "isReversal": false,
-      "confidence": 67,
-      "confidenceLabel": "High",
+      "confidence": 53,
+      "confidenceLabel": "Medium",
       "factorKeys": [
         "base",
         "compression",
-        "ftfc-full",
-        "rr-ok",
-        "close-location"
+        "ftfc-aligned",
+        "ftfc-opposed",
+        "rr-ok"
       ],
       "aligned": 3,
-      "opposed": 0,
-      "fullContinuity": true,
+      "opposed": 1,
+      "fullContinuity": false,
       "status": "POTENTIAL",
       "levels": {
         "entry": 1.06,
         "stop": 1.08,
         "target1": 1.02,
-        "target2": 0.99482,
+        "target2": 0.99603,
         "rr1": 1.5,
         "rr2": 2.5
       },
-      "setupBarTime": 1797811200,
-      "triggerBarEnd": 1797924548,
-      "enrolledOn": "2026-12-22",
+      "setupBarTime": 1798416000,
+      "triggerBarEnd": 1798531783,
+      "enrolledOn": "2026-12-29",
       "resolution": {
-        "lastBarTime": 1798444663,
         "status": "PENDING"
-      }
-    },
-    {
-      "key": "EURUSD=X|W|bearish|2-1-2 Reversal|1794182400",
-      "symbol": "EURUSD=X",
-      "symbolName": "EUR/USD",
-      "timeframe": "W",
-      "direction": "bearish",
-      "pattern": "2-1-2 Reversal",
-      "sequence": "2u-1-?",
-      "scenario": "reversal",
-      "compression": true,
-      "isReversal": true,
-      "confidence": 71,
-      "confidenceLabel": "High",
-      "factorKeys": [
-        "base",
-        "compression",
-        "ftfc-full",
-        "rr-ok",
-        "reversal-backed"
-      ],
-      "aligned": 3,
-      "opposed": 0,
-      "fullContinuity": true,
-      "status": "POTENTIAL",
-      "levels": {
-        "entry": 1.1,
-        "stop": 1.14,
-        "target1": 1.06,
-        "target2": 1.03,
-        "rr1": 1.5,
-        "rr2": 2.5
-      },
-      "setupBarTime": 1794182400,
-      "triggerBarEnd": 1794382892,
-      "enrolledOn": "2026-11-11",
-      "resolution": {
-        "lastBarTime": 1798444663,
-        "status": "OPEN",
-        "triggeredAt": 1794873600,
-        "fill": 1.0999,
-        "mfeR": 0.8324,
-        "maeR": 0.0544,
-        "barsHeld": 29,
-        "reachedTarget2": false,
-        "gappedEntry": true
-      }
-    },
-    {
-      "key": "EURUSD=X|W|bearish|2-2 Continuation|1794182400",
-      "symbol": "EURUSD=X",
-      "symbolName": "EUR/USD",
-      "timeframe": "W",
-      "direction": "bearish",
-      "pattern": "2-2 Continuation",
-      "sequence": "2d-?",
-      "scenario": "continuation",
-      "compression": false,
-      "isReversal": false,
-      "confidence": 51,
-      "confidenceLabel": "Medium",
-      "factorKeys": [
-        "base",
-        "ftfc-full",
-        "rr-ok"
-      ],
-      "aligned": 3,
-      "opposed": 0,
-      "fullContinuity": true,
-      "status": "POTENTIAL",
-      "levels": {
-        "entry": 1.1,
-        "stop": 1.14,
-        "target1": 1.04,
-        "target2": 1.01,
-        "rr1": 1.5,
-        "rr2": 2.5
-      },
-      "setupBarTime": 1794182400,
-      "triggerBarEnd": 1794471091,
-      "enrolledOn": "2026-11-12",
-      "resolution": {
-        "lastBarTime": 1798444663,
-        "status": "OPEN",
-        "triggeredAt": 1794873600,
-        "fill": 1.0999,
-        "mfeR": 0.8324,
-        "maeR": 0.0544,
-        "barsHeld": 29,
-        "reachedTarget2": false,
-        "gappedEntry": true
       }
     },
     {
@@ -857,13 +773,13 @@
       "triggerBarEnd": 1794990466,
       "enrolledOn": "2026-11-18",
       "resolution": {
-        "lastBarTime": 1798444663,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1795392000,
         "fill": 1.09,
-        "mfeR": 1.1769,
+        "mfeR": 1.178,
         "maeR": 0.5297,
-        "barsHeld": 25,
+        "barsHeld": 26,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -902,13 +818,13 @@
       "triggerBarEnd": 1795772205,
       "enrolledOn": "2026-11-27",
       "resolution": {
-        "lastBarTime": 1798444663,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1796342400,
         "fill": 1.08,
-        "mfeR": 0.4513,
+        "mfeR": 0.452,
         "maeR": 0.3148,
-        "barsHeld": 16,
+        "barsHeld": 17,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -947,13 +863,13 @@
       "triggerBarEnd": 1796145363,
       "enrolledOn": "2026-12-01",
       "resolution": {
-        "lastBarTime": 1798444663,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1796342400,
         "fill": 1.08,
-        "mfeR": 0.6769,
+        "mfeR": 0.678,
         "maeR": 0.4722,
-        "barsHeld": 16,
+        "barsHeld": 17,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -993,13 +909,13 @@
       "triggerBarEnd": 1797206400,
       "enrolledOn": "2026-12-14",
       "resolution": {
-        "lastBarTime": 1798444663,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1797379200,
         "fill": 1.07,
-        "mfeR": 0.1179,
+        "mfeR": 0.1187,
         "maeR": 0.2181,
-        "barsHeld": 8,
+        "barsHeld": 9,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -1038,7 +954,7 @@
       "triggerBarEnd": 1798416000,
       "enrolledOn": "2026-12-28",
       "resolution": {
-        "lastBarTime": 1798444663,
+        "lastBarTime": 1798502400,
         "status": "PENDING"
       }
     },
@@ -1078,7 +994,46 @@
       "triggerBarEnd": 1798096747,
       "enrolledOn": "2026-12-24",
       "resolution": {
-        "lastBarTime": 1798444663,
+        "lastBarTime": 1798502400,
+        "status": "PENDING"
+      }
+    },
+    {
+      "key": "GC=F|W|bullish|2-1-2 Reversal|1798434000",
+      "symbol": "GC=F",
+      "symbolName": "Gold Feb 27",
+      "timeframe": "W",
+      "direction": "bullish",
+      "pattern": "2-1-2 Reversal",
+      "sequence": "2d-1-?",
+      "scenario": "reversal",
+      "compression": true,
+      "isReversal": true,
+      "confidence": 61,
+      "confidenceLabel": "Medium",
+      "factorKeys": [
+        "base",
+        "compression",
+        "ftfc-full",
+        "rr-poor",
+        "reversal-backed"
+      ],
+      "aligned": 3,
+      "opposed": 0,
+      "fullContinuity": true,
+      "status": "POTENTIAL",
+      "levels": {
+        "entry": 3660,
+        "stop": 3594,
+        "target1": 3691,
+        "target2": 4755,
+        "rr1": 0.47,
+        "rr2": 16.59
+      },
+      "setupBarTime": 1798434000,
+      "triggerBarEnd": 1798531210,
+      "enrolledOn": "2026-12-29",
+      "resolution": {
         "status": "PENDING"
       }
     },
@@ -1118,13 +1073,13 @@
       "triggerBarEnd": 1795771628,
       "enrolledOn": "2026-11-27",
       "resolution": {
-        "lastBarTime": 1798434000,
+        "lastBarTime": 1798520400,
         "status": "OPEN",
         "triggeredAt": 1796014800,
         "fill": 3691.1,
         "mfeR": 0.7147,
         "maeR": 0.4117,
-        "barsHeld": 20,
+        "barsHeld": 21,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -1165,61 +1120,15 @@
       "triggerBarEnd": 1796331600,
       "enrolledOn": "2026-12-04",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1797949800,
         "fill": 329.2,
         "mfeR": 0.3711,
         "maeR": 0.7034,
-        "barsHeld": 3,
+        "barsHeld": 4,
         "reachedTarget2": false,
         "gappedEntry": true
-      }
-    },
-    {
-      "key": "GLD|W|bearish|3-2 Continuation|1794200400",
-      "symbol": "GLD",
-      "symbolName": "SPDR Gold Shares",
-      "timeframe": "W",
-      "direction": "bearish",
-      "pattern": "3-2 Continuation",
-      "sequence": "3-?",
-      "scenario": "continuation",
-      "compression": false,
-      "isReversal": false,
-      "confidence": 54,
-      "confidenceLabel": "Medium",
-      "factorKeys": [
-        "base",
-        "ftfc-full",
-        "rr-ok",
-        "close-location"
-      ],
-      "aligned": 4,
-      "opposed": 0,
-      "fullContinuity": true,
-      "status": "POTENTIAL",
-      "levels": {
-        "entry": 352.9,
-        "stop": 380.19,
-        "target1": 311.97,
-        "target2": 284.68,
-        "rr1": 1.5,
-        "rr2": 2.5
-      },
-      "setupBarTime": 1794200400,
-      "triggerBarEnd": 1794517200,
-      "enrolledOn": "2026-11-13",
-      "resolution": {
-        "lastBarTime": 1798122600,
-        "status": "OPEN",
-        "triggeredAt": 1794839400,
-        "fill": 352.9,
-        "mfeR": 1.4269,
-        "maeR": 0.133,
-        "barsHeld": 28,
-        "reachedTarget2": false,
-        "gappedEntry": false
       }
     },
     {
@@ -1258,60 +1167,13 @@
       "triggerBarEnd": 1795802400,
       "enrolledOn": "2026-11-28",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1796308200,
         "fill": 343.57,
         "mfeR": 0.3153,
         "maeR": 0.5726,
-        "barsHeld": 16,
-        "reachedTarget2": false,
-        "gappedEntry": true
-      }
-    },
-    {
-      "key": "GLD|W|bullish|2-2 Reversal|1797829200",
-      "symbol": "GLD",
-      "symbolName": "SPDR Gold Shares",
-      "timeframe": "W",
-      "direction": "bullish",
-      "pattern": "2-2 Reversal",
-      "sequence": "2d-?",
-      "scenario": "reversal",
-      "compression": false,
-      "isReversal": true,
-      "confidence": 54,
-      "confidenceLabel": "Medium",
-      "factorKeys": [
-        "base",
-        "ftfc-aligned",
-        "ftfc-opposed",
-        "rr-strong",
-        "reversal-backed"
-      ],
-      "aligned": 3,
-      "opposed": 1,
-      "fullContinuity": false,
-      "status": "POTENTIAL",
-      "levels": {
-        "entry": 332.98,
-        "stop": 330.79,
-        "target1": 338,
-        "target2": 429.42,
-        "rr1": 2.29,
-        "rr2": 44.04
-      },
-      "setupBarTime": 1797829200,
-      "triggerBarEnd": 1797973200,
-      "enrolledOn": "2026-12-23",
-      "resolution": {
-        "lastBarTime": 1798122600,
-        "status": "OPEN",
-        "triggeredAt": 1798122600,
-        "fill": 333,
-        "mfeR": 0.5023,
-        "maeR": 0.4299,
-        "barsHeld": 1,
+        "barsHeld": 17,
         "reachedTarget2": false,
         "gappedEntry": true
       }
@@ -1353,7 +1215,7 @@
       "triggerBarEnd": 1796331601,
       "enrolledOn": "2026-12-04",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -1393,6 +1255,7 @@
       "triggerBarEnd": 1798135201,
       "enrolledOn": "2026-12-25",
       "resolution": {
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -1431,13 +1294,13 @@
       "triggerBarEnd": 1796083200,
       "enrolledOn": "2026-12-07",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1796428800,
         "fill": 55.75,
         "mfeR": 0.0342,
         "maeR": 0.4585,
-        "barsHeld": 24,
+        "barsHeld": 25,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -1477,13 +1340,13 @@
       "triggerBarEnd": 1790812800,
       "enrolledOn": "2026-10-08",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1792800000,
         "fill": 75.17,
         "mfeR": 0.9003,
         "maeR": 0.9539,
-        "barsHeld": 66,
+        "barsHeld": 67,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -1523,7 +1386,7 @@
       "triggerBarEnd": 1796083200,
       "enrolledOn": "2026-12-01",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "PENDING"
       }
     },
@@ -1561,13 +1424,13 @@
       "triggerBarEnd": 1788220800,
       "enrolledOn": "2026-09-01",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1788393600,
         "fill": 88.64,
         "mfeR": 0.2491,
         "maeR": 0.9063,
-        "barsHeld": 117,
+        "barsHeld": 118,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -1608,13 +1471,13 @@
       "triggerBarEnd": 1797206400,
       "enrolledOn": "2026-12-14",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1797292800,
         "fill": 64.86,
         "mfeR": 0.8073,
         "maeR": 0.7585,
-        "barsHeld": 14,
+        "barsHeld": 15,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -1655,13 +1518,13 @@
       "triggerBarEnd": 1795208403,
       "enrolledOn": "2026-11-21",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1795444200,
         "fill": 263.73,
         "mfeR": 0.3688,
         "maeR": 0.6468,
-        "barsHeld": 23,
+        "barsHeld": 24,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -1701,7 +1564,7 @@
       "triggerBarEnd": 1797454800,
       "enrolledOn": "2026-12-17",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -1739,13 +1602,13 @@
       "triggerBarEnd": 1798059600,
       "enrolledOn": "2026-12-24",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1798122600,
         "fill": 268.36,
         "mfeR": 0.1368,
-        "maeR": 0.4289,
-        "barsHeld": 1,
+        "maeR": 0.4632,
+        "barsHeld": 2,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -1786,15 +1649,55 @@
       "triggerBarEnd": 1797541200,
       "enrolledOn": "2026-12-18",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1797604200,
         "fill": 266.03,
         "mfeR": 0.2691,
         "maeR": 0.2134,
-        "barsHeld": 5,
+        "barsHeld": 6,
         "reachedTarget2": false,
         "gappedEntry": false
+      }
+    },
+    {
+      "key": "JUP-USD|D|bullish|2-2 Reversal|1798416000",
+      "symbol": "JUP-USD",
+      "symbolName": "Jupiter USD",
+      "timeframe": "D",
+      "direction": "bullish",
+      "pattern": "2-2 Reversal",
+      "sequence": "2d-?",
+      "scenario": "reversal",
+      "compression": false,
+      "isReversal": true,
+      "confidence": 63,
+      "confidenceLabel": "Medium",
+      "factorKeys": [
+        "base",
+        "ftfc-full",
+        "rr-ok",
+        "close-location",
+        "reversal-backed"
+      ],
+      "aligned": 3,
+      "opposed": 0,
+      "fullContinuity": true,
+      "status": "POTENTIAL",
+      "levels": {
+        "entry": 0.00025,
+        "stop": -0.00009,
+        "target1": 0.00076,
+        "target2": 0.0011,
+        "rr1": 1.5,
+        "rr2": 2.5
+      },
+      "setupBarTime": 1798416000,
+      "triggerBarEnd": 1798502400,
+      "enrolledOn": "2026-12-29",
+      "resolution": {
+        "lastBarTime": 1798502400,
+        "status": "PENDING"
       }
     },
     {
@@ -1831,7 +1734,7 @@
       "triggerBarEnd": 1796730425,
       "enrolledOn": "2026-12-08",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "PENDING"
       }
     },
@@ -1871,7 +1774,7 @@
       "triggerBarEnd": 1796251022,
       "enrolledOn": "2026-12-02",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "PENDING"
       }
     },
@@ -1911,7 +1814,7 @@
       "triggerBarEnd": 1797005825,
       "enrolledOn": "2026-12-11",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "PENDING"
       }
     },
@@ -1951,7 +1854,7 @@
       "triggerBarEnd": 1798184045,
       "enrolledOn": "2026-12-25",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "PENDING"
       }
     },
@@ -1990,7 +1893,46 @@
       "triggerBarEnd": 1798416000,
       "enrolledOn": "2026-12-28",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
+        "status": "PENDING"
+      }
+    },
+    {
+      "key": "JUP-USD|W|bullish|2-1-2 Continuation|1798416000",
+      "symbol": "JUP-USD",
+      "symbolName": "Jupiter USD",
+      "timeframe": "W",
+      "direction": "bullish",
+      "pattern": "2-1-2 Continuation",
+      "sequence": "2u-1-?",
+      "scenario": "continuation",
+      "compression": true,
+      "isReversal": false,
+      "confidence": 57,
+      "confidenceLabel": "Medium",
+      "factorKeys": [
+        "base",
+        "compression",
+        "ftfc-full",
+        "rr-poor",
+        "close-location"
+      ],
+      "aligned": 3,
+      "opposed": 0,
+      "fullContinuity": true,
+      "status": "POTENTIAL",
+      "levels": {
+        "entry": 0.00025,
+        "stop": -0.00009,
+        "target1": 0.00026,
+        "target2": 0.34881,
+        "rr1": 0.04,
+        "rr2": 1025.19
+      },
+      "setupBarTime": 1798416000,
+      "triggerBarEnd": 1798531684,
+      "enrolledOn": "2026-12-29",
+      "resolution": {
         "status": "PENDING"
       }
     },
@@ -2032,59 +1974,13 @@
       "triggerBarEnd": 1798416000,
       "enrolledOn": "2026-12-28",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1798416000,
         "fill": 40.97,
-        "mfeR": 0.2244,
+        "mfeR": 0.6987,
         "maeR": 0.3338,
-        "barsHeld": 1,
-        "reachedTarget2": false,
-        "gappedEntry": false
-      }
-    },
-    {
-      "key": "META|D|bullish|3-2 Continuation|1798036200",
-      "symbol": "META",
-      "symbolName": "Meta Platforms, Inc.",
-      "timeframe": "D",
-      "direction": "bullish",
-      "pattern": "3-2 Continuation",
-      "sequence": "3-?",
-      "scenario": "continuation",
-      "compression": false,
-      "isReversal": false,
-      "confidence": 55,
-      "confidenceLabel": "Medium",
-      "factorKeys": [
-        "base",
-        "ftfc-full",
-        "rr-ok",
-        "in-force"
-      ],
-      "aligned": 4,
-      "opposed": 0,
-      "fullContinuity": true,
-      "status": "TRIGGERED",
-      "levels": {
-        "entry": 737.01,
-        "stop": 722.75,
-        "target1": 758.4,
-        "target2": 772.66,
-        "rr1": 1.5,
-        "rr2": 2.5
-      },
-      "setupBarTime": 1798036200,
-      "triggerBarEnd": 1798122600,
-      "enrolledOn": "2026-12-25",
-      "resolution": {
-        "lastBarTime": 1798122600,
-        "status": "OPEN",
-        "triggeredAt": 1798122600,
-        "fill": 737.01,
-        "mfeR": 0.5351,
-        "maeR": 0.5259,
-        "barsHeld": 1,
+        "barsHeld": 2,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -2124,7 +2020,7 @@
       "triggerBarEnd": 1796245201,
       "enrolledOn": "2026-12-02",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -2163,13 +2059,13 @@
       "triggerBarEnd": 1796158800,
       "enrolledOn": "2026-12-02",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1796221800,
         "fill": 471.95,
         "mfeR": 2.2237,
         "maeR": 0.2617,
-        "barsHeld": 17,
+        "barsHeld": 18,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -2209,13 +2105,13 @@
       "triggerBarEnd": 1797224400,
       "enrolledOn": "2026-12-14",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1797258600,
         "fill": 435.69,
         "mfeR": 0.4038,
-        "maeR": 0.74,
-        "barsHeld": 9,
+        "maeR": 0.7447,
+        "barsHeld": 10,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -2254,13 +2150,13 @@
       "triggerBarEnd": 1798059601,
       "enrolledOn": "2026-12-24",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1798122600,
         "fill": 465.75,
-        "mfeR": 0.1013,
-        "maeR": 0.2841,
-        "barsHeld": 1,
+        "mfeR": 0.1192,
+        "maeR": 0.3701,
+        "barsHeld": 2,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -2301,13 +2197,13 @@
       "triggerBarEnd": 1797365640,
       "enrolledOn": "2026-12-15",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1797431400,
         "fill": 121.57,
         "mfeR": 0.0864,
         "maeR": 0.634,
-        "barsHeld": 7,
+        "barsHeld": 8,
         "reachedTarget2": false,
         "gappedEntry": true
       }
@@ -2349,7 +2245,7 @@
       "triggerBarEnd": 1796331600,
       "enrolledOn": "2026-12-04",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -2389,7 +2285,7 @@
       "triggerBarEnd": 1798059600,
       "enrolledOn": "2026-12-24",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -2429,13 +2325,13 @@
       "triggerBarEnd": 1797005883,
       "enrolledOn": "2026-12-11",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1797517800,
         "fill": 134.4,
         "mfeR": 1.2358,
         "maeR": 0.4341,
-        "barsHeld": 6,
+        "barsHeld": 7,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -2477,13 +2373,13 @@
       "triggerBarEnd": 1797541200,
       "enrolledOn": "2026-12-18",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1797604200,
         "fill": 138.47,
         "mfeR": 0.3688,
         "maeR": 0.2402,
-        "barsHeld": 5,
+        "barsHeld": 6,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -2524,7 +2420,7 @@
       "triggerBarEnd": 1798059600,
       "enrolledOn": "2026-12-24",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -2567,15 +2463,148 @@
       "triggerBarEnd": 1796331600,
       "enrolledOn": "2026-12-04",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1798036200,
         "fill": 79.64,
-        "mfeR": 0.0421,
+        "mfeR": 0.1579,
         "maeR": 0.4421,
-        "barsHeld": 2,
+        "barsHeld": 3,
         "reachedTarget2": false,
         "gappedEntry": false
+      }
+    },
+    {
+      "key": "XLC|D|bearish|2-2 Reversal|1798122600",
+      "symbol": "XLC",
+      "symbolName": "State Street Communication Serv",
+      "timeframe": "D",
+      "direction": "bearish",
+      "pattern": "2-2 Reversal",
+      "sequence": "2u-?",
+      "scenario": "reversal",
+      "compression": false,
+      "isReversal": true,
+      "confidence": 54,
+      "confidenceLabel": "Medium",
+      "factorKeys": [
+        "base",
+        "ftfc-full",
+        "rr-poor",
+        "reversal-backed",
+        "in-force"
+      ],
+      "aligned": 4,
+      "opposed": 0,
+      "fullContinuity": true,
+      "status": "TRIGGERED",
+      "levels": {
+        "entry": 116.87,
+        "stop": 118.1,
+        "target1": 115.96,
+        "target2": 101.4,
+        "rr1": 0.74,
+        "rr2": 12.57
+      },
+      "setupBarTime": 1798122600,
+      "triggerBarEnd": 1798468200,
+      "enrolledOn": "2026-12-29",
+      "resolution": {
+        "lastBarTime": 1798468200,
+        "status": "OPEN",
+        "triggeredAt": 1798468200,
+        "fill": 116.87,
+        "mfeR": 0.2927,
+        "maeR": 0.4715,
+        "barsHeld": 1,
+        "reachedTarget2": false,
+        "gappedEntry": false
+      }
+    },
+    {
+      "key": "XLC|W|bearish|3-2-2 Reversal|1797829200",
+      "symbol": "XLC",
+      "symbolName": "State Street Communication Serv",
+      "timeframe": "W",
+      "direction": "bearish",
+      "pattern": "3-2-2 Reversal",
+      "sequence": "3-2u-?",
+      "scenario": "reversal",
+      "compression": false,
+      "isReversal": true,
+      "confidence": 63,
+      "confidenceLabel": "Medium",
+      "factorKeys": [
+        "base",
+        "ftfc-full",
+        "rr-ok",
+        "reversal-backed"
+      ],
+      "aligned": 4,
+      "opposed": 0,
+      "fullContinuity": true,
+      "status": "POTENTIAL",
+      "levels": {
+        "entry": 115.17,
+        "stop": 118.1,
+        "target1": 111.61,
+        "target2": 99.32,
+        "rr1": 1.22,
+        "rr2": 5.42
+      },
+      "setupBarTime": 1797829200,
+      "triggerBarEnd": 1798434000,
+      "enrolledOn": "2026-12-29",
+      "resolution": {
+        "lastBarTime": 1798468200,
+        "status": "PENDING"
+      }
+    },
+    {
+      "key": "XLE|D|bullish|2-2 Continuation|1798122600",
+      "symbol": "XLE",
+      "symbolName": "State Street Energy Select Sect",
+      "timeframe": "D",
+      "direction": "bullish",
+      "pattern": "2-2 Continuation",
+      "sequence": "2u-?",
+      "scenario": "continuation",
+      "compression": false,
+      "isReversal": false,
+      "confidence": 52,
+      "confidenceLabel": "Medium",
+      "factorKeys": [
+        "base",
+        "ftfc-full",
+        "rr-poor",
+        "close-location",
+        "in-force"
+      ],
+      "aligned": 4,
+      "opposed": 0,
+      "fullContinuity": true,
+      "status": "TRIGGERED",
+      "levels": {
+        "entry": 62.23,
+        "stop": 61.46,
+        "target1": 62.68,
+        "target2": 64.24,
+        "rr1": 0.58,
+        "rr2": 2.61
+      },
+      "setupBarTime": 1798122600,
+      "triggerBarEnd": 1798468200,
+      "enrolledOn": "2026-12-29",
+      "resolution": {
+        "lastBarTime": 1798468200,
+        "status": "OPEN",
+        "triggeredAt": 1798468200,
+        "fill": 62.29,
+        "mfeR": 0.2651,
+        "maeR": 0.2289,
+        "barsHeld": 1,
+        "reachedTarget2": false,
+        "gappedEntry": true
       }
     },
     {
@@ -2614,7 +2643,7 @@
       "triggerBarEnd": 1796763600,
       "enrolledOn": "2026-12-09",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -2654,7 +2683,55 @@
       "triggerBarEnd": 1798135200,
       "enrolledOn": "2026-12-25",
       "resolution": {
+        "lastBarTime": 1798468200,
         "status": "PENDING"
+      }
+    },
+    {
+      "key": "XLE|W|bullish|2-2 Continuation|1797829200",
+      "symbol": "XLE",
+      "symbolName": "State Street Energy Select Sect",
+      "timeframe": "W",
+      "direction": "bullish",
+      "pattern": "2-2 Continuation",
+      "sequence": "2u-?",
+      "scenario": "continuation",
+      "compression": false,
+      "isReversal": false,
+      "confidence": 52,
+      "confidenceLabel": "Medium",
+      "factorKeys": [
+        "base",
+        "ftfc-full",
+        "rr-poor",
+        "close-location",
+        "in-force"
+      ],
+      "aligned": 4,
+      "opposed": 0,
+      "fullContinuity": true,
+      "status": "TRIGGERED",
+      "levels": {
+        "entry": 62.23,
+        "stop": 59.67,
+        "target1": 62.95,
+        "target2": 70.15,
+        "rr1": 0.28,
+        "rr2": 3.09
+      },
+      "setupBarTime": 1797829200,
+      "triggerBarEnd": 1798434000,
+      "enrolledOn": "2026-12-29",
+      "resolution": {
+        "lastBarTime": 1798468200,
+        "status": "OPEN",
+        "triggeredAt": 1798468200,
+        "fill": 62.29,
+        "mfeR": 0.084,
+        "maeR": 0.0725,
+        "barsHeld": 1,
+        "reachedTarget2": false,
+        "gappedEntry": true
       }
     },
     {
@@ -2693,13 +2770,13 @@
       "triggerBarEnd": 1798122600,
       "enrolledOn": "2026-12-25",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1798122600,
         "fill": 55.78,
         "mfeR": 0.6531,
         "maeR": 0.2449,
-        "barsHeld": 1,
+        "barsHeld": 2,
         "reachedTarget2": false,
         "gappedEntry": true
       }
@@ -2739,7 +2816,7 @@
       "triggerBarEnd": 1796331600,
       "enrolledOn": "2026-12-04",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -2779,6 +2856,7 @@
       "triggerBarEnd": 1798135200,
       "enrolledOn": "2026-12-25",
       "resolution": {
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -2818,13 +2896,13 @@
       "triggerBarEnd": 1798122600,
       "enrolledOn": "2026-12-25",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1798122600,
         "fill": 167,
         "mfeR": 0.3395,
-        "maeR": 0.0557,
-        "barsHeld": 1,
+        "maeR": 0.4589,
+        "barsHeld": 2,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -2865,7 +2943,7 @@
       "triggerBarEnd": 1797886800,
       "enrolledOn": "2026-12-22",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -2903,7 +2981,7 @@
       "triggerBarEnd": 1797005882,
       "enrolledOn": "2026-12-11",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -2943,13 +3021,13 @@
       "triggerBarEnd": 1793653200,
       "enrolledOn": "2026-11-03",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1793802600,
         "fill": 90.52,
         "mfeR": 0.3097,
         "maeR": 0.35,
-        "barsHeld": 36,
+        "barsHeld": 37,
         "reachedTarget2": false,
         "gappedEntry": true
       }
@@ -2991,13 +3069,13 @@
       "triggerBarEnd": 1797365646,
       "enrolledOn": "2026-12-15",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1797431400,
         "fill": 87.01,
         "mfeR": 0.0467,
         "maeR": 0.9433,
-        "barsHeld": 7,
+        "barsHeld": 8,
         "reachedTarget2": false,
         "gappedEntry": true
       }
@@ -3038,6 +3116,53 @@
       "triggerBarEnd": 1798135200,
       "enrolledOn": "2026-12-25",
       "resolution": {
+        "lastBarTime": 1798468200,
+        "status": "OPEN",
+        "triggeredAt": 1798468200,
+        "fill": 89.09,
+        "mfeR": 0.2242,
+        "maeR": 0.0314,
+        "barsHeld": 1,
+        "reachedTarget2": false,
+        "gappedEntry": true
+      }
+    },
+    {
+      "key": "XLV|D|bearish|Rev Strat (1-2-2) Reversal|1798122600",
+      "symbol": "XLV",
+      "symbolName": "State Street Health Care Select",
+      "timeframe": "D",
+      "direction": "bearish",
+      "pattern": "Rev Strat (1-2-2) Reversal",
+      "sequence": "1-2u-?",
+      "scenario": "reversal",
+      "compression": false,
+      "isReversal": true,
+      "confidence": 54,
+      "confidenceLabel": "Medium",
+      "factorKeys": [
+        "base",
+        "ftfc-full",
+        "rr-poor",
+        "reversal-backed"
+      ],
+      "aligned": 4,
+      "opposed": 0,
+      "fullContinuity": true,
+      "status": "POTENTIAL",
+      "levels": {
+        "entry": 180.08,
+        "stop": 181.51,
+        "target1": 179.43,
+        "target2": 173.55,
+        "rr1": 0.45,
+        "rr2": 4.57
+      },
+      "setupBarTime": 1798122600,
+      "triggerBarEnd": 1798468200,
+      "enrolledOn": "2026-12-29",
+      "resolution": {
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -3077,13 +3202,13 @@
       "triggerBarEnd": 1793912400,
       "enrolledOn": "2026-11-06",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1793975400,
         "fill": 181.28,
         "mfeR": 0.6995,
         "maeR": 0.9095,
-        "barsHeld": 34,
+        "barsHeld": 35,
         "reachedTarget2": false,
         "gappedEntry": true
       }
@@ -3124,15 +3249,53 @@
       "triggerBarEnd": 1797541200,
       "enrolledOn": "2026-12-18",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "OPEN",
         "triggeredAt": 1797949800,
         "fill": 179.98,
-        "mfeR": 0.236,
+        "mfeR": 0.3012,
         "maeR": 0.2562,
-        "barsHeld": 3,
+        "barsHeld": 4,
         "reachedTarget2": false,
         "gappedEntry": false
+      }
+    },
+    {
+      "key": "XLY|D|bullish|2-2 Continuation|1798122600",
+      "symbol": "XLY",
+      "symbolName": "State Street Consumer Discretio",
+      "timeframe": "D",
+      "direction": "bullish",
+      "pattern": "2-2 Continuation",
+      "sequence": "2u-?",
+      "scenario": "continuation",
+      "compression": false,
+      "isReversal": false,
+      "confidence": 51,
+      "confidenceLabel": "Medium",
+      "factorKeys": [
+        "base",
+        "ftfc-full",
+        "rr-ok"
+      ],
+      "aligned": 4,
+      "opposed": 0,
+      "fullContinuity": true,
+      "status": "POTENTIAL",
+      "levels": {
+        "entry": 119.3,
+        "stop": 118.83,
+        "target1": 120.05,
+        "target2": 121.82,
+        "rr1": 1.6,
+        "rr2": 5.36
+      },
+      "setupBarTime": 1798122600,
+      "triggerBarEnd": 1798468200,
+      "enrolledOn": "2026-12-29",
+      "resolution": {
+        "lastBarTime": 1798468200,
+        "status": "PENDING"
       }
     },
     {
@@ -3170,7 +3333,7 @@
       "triggerBarEnd": 1796763600,
       "enrolledOn": "2026-12-09",
       "resolution": {
-        "lastBarTime": 1798122600,
+        "lastBarTime": 1798468200,
         "status": "PENDING"
       }
     },
@@ -3210,13 +3373,13 @@
       "triggerBarEnd": 1797206400,
       "enrolledOn": "2026-12-14",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1797206400,
         "fill": 0.76,
         "mfeR": 0.3745,
         "maeR": 0.5892,
-        "barsHeld": 15,
+        "barsHeld": 16,
         "reachedTarget2": false,
         "gappedEntry": false
       }
@@ -3257,13 +3420,13 @@
       "triggerBarEnd": 1797811200,
       "enrolledOn": "2026-12-24",
       "resolution": {
-        "lastBarTime": 1798416000,
+        "lastBarTime": 1798502400,
         "status": "OPEN",
         "triggeredAt": 1798070400,
         "fill": 0.8029,
         "mfeR": 0.3352,
-        "maeR": 0.4481,
-        "barsHeld": 5,
+        "maeR": 0.5356,
+        "barsHeld": 6,
         "reachedTarget2": false,
         "gappedEntry": false
       }
