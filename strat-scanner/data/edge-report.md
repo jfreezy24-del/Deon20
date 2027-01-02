@@ -1,15 +1,15 @@
 # Edge Report — live signal record
 
-_Generated 2027-01-01_ · **2828** settled signals from 2026-08-17 to 2027-01-01 · 32 open, 43 pending (excluded)
+_Generated 2027-01-02_ · **2835** settled signals from 2026-08-17 to 2027-01-02 · 32 open, 43 pending (excluded)
 
 Forward record of every signal published at confidence ≥ 50 on D/W/M structure across 35 symbols, resolved against daily bars. Out-of-sample by construction: each signal was enrolled when it was published, before its outcome existed. The trigger stays actionable for 1 bar(s) of its own timeframe and trades are held at most 6. Compare against `calibration.md`, which measures the same engine over history — a large gap between the two is a live-run problem, not a strategy one.
 
 ## Headline
 
-- **69%** of published signals actually triggered (1953 of 2828) — the rest expired unfilled.
+- **69%** of published signals actually triggered (1958 of 2835) — the rest expired unfilled.
 - Of those trades, **73%** reached target 1, 23% stopped out, 5% timed out.
-- **Expectancy +1.53R per trade taken**, +1.05R per signal published.
-- Promised **0.69R** to target 1 on average; delivered **+1.53R**.
+- **Expectancy +1.52R per trade taken**, +1.05R per signal published.
+- Promised **0.69R** to target 1 on average; delivered **+1.52R**.
 - Trades ran **2.23R** in favour at best and **0.65R** against at worst; **2%** went on to extended magnitude.
 
 ## Does confidence mean anything?
@@ -18,12 +18,12 @@ The score is ordinal, not a probability — the only claim it makes is that a hi
 
 |  | n | Trig% | Trades | Win% | Avg R | R/signal | Total R |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 45–54 | 1335 | 65% | 873 | 79% | +1.43 | +0.94 | +1252.04 |
-| 55–64 | 1163 | 71% | 825 | 69% | +2.07 | +1.47 | +1711.75 |
+| 45–54 | 1338 | 65% | 875 | 79% | +1.43 | +0.94 | +1252.24 |
+| 55–64 | 1167 | 71% | 828 | 69% | +2.07 | +1.47 | +1712.97 |
 | 65–74 (High) | 297 | 77% | 229 | 62% | +0.06 | +0.04 | +13.36 |
 | 75+ (High) | 33 | 79% | 26 | 62% | +0.19 | +0.15 | +5.05 |
 
-Spearman rank correlation between confidence and realised R: **0.001** — **no relationship** — confidence is currently decoration; the score is not ranking anything.
+Spearman rank correlation between confidence and realised R: **0.002** — **no relationship** — confidence is currently decoration; the score is not ranking anything.
 
 ## Which confidence terms are earning their weight?
 
@@ -31,18 +31,18 @@ Mean R per signal when a term fired versus when it did not. A term should lift r
 
 | Factor | Fired (n) | R/signal | Did not (n) | R/signal | Lift | Win% w/ vs w/o |
 | --- | --- | --- | --- | --- | --- | --- |
-| `compression` | 861 | +2.21 | 1967 | +0.55 | +1.67 | 74% vs 72% |
-| `ftfc-aligned` | 614 | +2.12 | 2214 | +0.76 | +1.37 | 71% vs 73% |
-| `ftfc-opposed` | 614 | +2.12 | 2214 | +0.76 | +1.37 | 71% vs 73% |
-| `base` | 2828 | +1.05 | 0 | +0.00 | +1.05 | 73% vs 0% |
-| `rr-poor` | 1960 | +1.22 | 868 | +0.67 | +0.55 | 84% vs 39% |
-| `reversal-backed` | 1575 | +1.15 | 1253 | +0.94 | +0.21 | 77% vs 67% |
-| `close-location` | 1535 | +1.12 | 1293 | +0.98 | +0.14 | 75% vs 69% |
-| `rr-ok` | 800 | +0.73 | 2028 | +1.18 | -0.46 | 39% vs 82% |
-| `rr-strong` | 68 | +0.05 | 2760 | +1.08 | -1.03 | 34% vs 74% |
-| `volume` | 612 | +0.03 | 2216 | +1.34 | -1.31 | 67% vs 74% |
-| `ftfc-full` | 2212 | +0.76 | 616 | +2.12 | -1.36 | 73% vs 71% |
-| `in-force` | 1340 | -0.04 | 1488 | +2.04 | -2.09 | 74% vs 69% |
+| `compression` | 862 | +2.21 | 1973 | +0.55 | +1.67 | 75% vs 72% |
+| `ftfc-aligned` | 616 | +2.12 | 2219 | +0.76 | +1.36 | 71% vs 73% |
+| `ftfc-opposed` | 616 | +2.12 | 2219 | +0.76 | +1.36 | 71% vs 73% |
+| `base` | 2835 | +1.05 | 0 | +0.00 | +1.05 | 73% vs 0% |
+| `rr-poor` | 1965 | +1.22 | 870 | +0.67 | +0.55 | 84% vs 39% |
+| `reversal-backed` | 1579 | +1.15 | 1256 | +0.93 | +0.21 | 78% vs 67% |
+| `close-location` | 1541 | +1.12 | 1294 | +0.98 | +0.14 | 75% vs 69% |
+| `rr-ok` | 802 | +0.72 | 2033 | +1.18 | -0.46 | 39% vs 82% |
+| `rr-strong` | 68 | +0.05 | 2767 | +1.08 | -1.03 | 34% vs 74% |
+| `volume` | 614 | +0.03 | 2221 | +1.34 | -1.31 | 67% vs 74% |
+| `ftfc-full` | 2217 | +0.76 | 618 | +2.11 | -1.36 | 73% vs 71% |
+| `in-force` | 1344 | -0.04 | 1491 | +2.04 | -2.08 | 74% vs 69% |
 
 ## By pattern
 
@@ -50,22 +50,22 @@ Which setups to keep taking, and which to stop.
 
 |  | n | Trig% | Trades | Win% | Avg R | R/signal | Total R |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2-2 Reversal | 747 | 73% | 549 | 78% | -0.07 | -0.05 | -40.23 |
-| 2-2 Continuation | 744 | 68% | 504 | 63% | +1.14 | +0.78 | +576.64 |
-| 2-1-2 Reversal | 342 | 69% | 236 | 72% | -0.01 | -0.01 | -3.16 |
+| 2-2 Reversal | 749 | 74% | 551 | 78% | -0.07 | -0.05 | -39.93 |
+| 2-2 Continuation | 746 | 68% | 505 | 63% | +1.14 | +0.77 | +576.73 |
+| 2-1-2 Reversal | 343 | 69% | 237 | 72% | -0.01 | -0.01 | -2.20 |
 | 2-1-2 Continuation | 310 | 72% | 223 | 76% | +2.69 | +1.94 | +600.12 |
 | Rev Strat (1-2-2) Reversal | 207 | 57% | 118 | 83% | +0.04 | +0.02 | +5.12 |
-| 3-2-2 Reversal | 143 | 58% | 83 | 81% | +6.52 | +3.79 | +541.33 |
+| 3-2-2 Reversal | 144 | 58% | 84 | 81% | +6.45 | +3.76 | +541.40 |
 | 3-1-2 Reversal | 138 | 65% | 90 | 81% | +14.52 | +9.47 | +1306.87 |
-| 3-2 Continuation | 126 | 85% | 107 | 64% | -0.07 | -0.06 | -7.72 |
+| 3-2 Continuation | 127 | 84% | 107 | 64% | -0.07 | -0.06 | -7.72 |
 | 1-1-2 Continuation | 71 | 61% | 43 | 70% | +0.07 | +0.05 | +3.22 |
 
 ## By timeframe
 
 |  | n | Trig% | Trades | Win% | Avg R | R/signal | Total R |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| D | 1737 | 66% | 1138 | 72% | -0.03 | -0.02 | -30.02 |
-| W | 814 | 72% | 588 | 75% | +0.93 | +0.67 | +544.77 |
+| D | 1743 | 66% | 1142 | 72% | -0.03 | -0.02 | -29.56 |
+| W | 815 | 72% | 589 | 75% | +0.93 | +0.67 | +545.73 |
 | M | 277 | 82% | 227 | 67% | +10.87 | +8.91 | +2467.45 |
 
 ## By timeframe continuity
@@ -74,23 +74,23 @@ FTFC is the single heaviest term in the model (24 points). This is where it is s
 
 |  | n | Trig% | Trades | Win% | Avg R | R/signal | Total R |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Full continuity | 2212 | 66% | 1467 | 73% | +1.14 | +0.76 | +1677.95 |
-| Mixed | 614 | 79% | 486 | 71% | +2.68 | +2.12 | +1304.24 |
+| Full continuity | 2217 | 66% | 1470 | 73% | +1.14 | +0.76 | +1678.34 |
+| Mixed | 616 | 79% | 488 | 71% | +2.67 | +2.12 | +1305.28 |
 | Flat / unknown | 2 | 0% | 0 | — | — | +0.00 | +0.00 |
 
 ## Reversal vs continuation
 
 |  | n | Trig% | Trades | Win% | Avg R | R/signal | Total R |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Continuation | 1251 | 70% | 877 | 67% | +1.34 | +0.94 | +1172.26 |
-| Reversal | 1577 | 68% | 1076 | 77% | +1.68 | +1.15 | +1809.94 |
+| Continuation | 1254 | 70% | 878 | 67% | +1.34 | +0.93 | +1172.35 |
+| Reversal | 1581 | 68% | 1080 | 78% | +1.68 | +1.15 | +1811.26 |
 
 ## Compression vs directional trigger
 
 |  | n | Trig% | Trades | Win% | Avg R | R/signal | Total R |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Directional trigger bar | 1967 | 69% | 1361 | 72% | +0.79 | +0.55 | +1075.14 |
-| Inside-bar compression (X-1-?) | 861 | 69% | 592 | 74% | +3.22 | +2.21 | +1907.06 |
+| Directional trigger bar | 1973 | 69% | 1365 | 72% | +0.79 | +0.55 | +1075.60 |
+| Inside-bar compression (X-1-?) | 862 | 69% | 593 | 75% | +3.22 | +2.21 | +1908.02 |
 
 ## By symbol
 
@@ -98,19 +98,19 @@ Ordered by R per signal. Thin samples — read as a hint, not a verdict.
 
 |  | n | Trig% | Trades | Win% | Avg R | R/signal | Total R |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| JUP-USD | 125 | 17% | 21 | 100% | +144.61 | +24.30 | +3036.89 |
+| JUP-USD | 126 | 17% | 21 | 100% | +144.61 | +24.10 | +3036.89 |
 | TLT | 77 | 66% | 51 | 82% | +0.34 | +0.23 | +17.47 |
 | AMD | 86 | 79% | 68 | 79% | +0.24 | +0.19 | +16.22 |
-| BTC-USD | 70 | 80% | 56 | 75% | +0.14 | +0.11 | +7.58 |
-| LTC-USD | 63 | 78% | 49 | 78% | +0.11 | +0.08 | +5.34 |
-| DOGE-USD | 72 | 76% | 55 | 65% | +0.08 | +0.06 | +4.28 |
+| BTC-USD | 71 | 80% | 57 | 75% | +0.13 | +0.11 | +7.65 |
+| LTC-USD | 64 | 78% | 50 | 78% | +0.13 | +0.10 | +6.30 |
+| DOGE-USD | 73 | 77% | 56 | 66% | +0.08 | +0.06 | +4.38 |
 | EURUSD=X | 93 | 11% | 10 | 40% | +0.55 | +0.06 | +5.49 |
 | XRP-USD | 81 | 65% | 53 | 72% | +0.09 | +0.06 | +4.71 |
-| SOL-USD | 68 | 74% | 50 | 72% | +0.05 | +0.04 | +2.68 |
+| SOL-USD | 69 | 74% | 51 | 73% | +0.05 | +0.04 | +2.78 |
 | XLI | 91 | 76% | 69 | 86% | +0.05 | +0.03 | +3.18 |
-| ETH-USD | 70 | 79% | 55 | 71% | +0.03 | +0.02 | +1.70 |
+| ETH-USD | 71 | 77% | 55 | 71% | +0.03 | +0.02 | +1.70 |
+| HYPE-USD | 65 | 82% | 53 | 72% | +0.02 | +0.02 | +1.20 |
 | XLU | 91 | 75% | 68 | 71% | +0.02 | +0.02 | +1.63 |
-| HYPE-USD | 64 | 81% | 52 | 71% | +0.02 | +0.02 | +1.01 |
 | META | 82 | 63% | 52 | 69% | +0.02 | +0.01 | +0.87 |
 | DIA | 92 | 85% | 78 | 81% | +0.01 | +0.01 | +0.69 |
 | XLP | 82 | 72% | 59 | 71% | -0.00 | -0.00 | -0.08 |
